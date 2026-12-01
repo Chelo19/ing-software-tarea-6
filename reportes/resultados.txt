@@ -1,0 +1,15 @@
+RESULTADOS REALES DE JUNIT 5
+Fuente: XML de Maven Surefire
+
+subclaseHeredaDatosDelCliente: APROBADA
+calcularFacturaSinMinutosExtra: APROBADA
+calcularFacturaConMinutosExtraYDescuento: APROBADA
+cambiarPlanActualizaCostoYVelocidad: APROBADA
+estimarTiempoDescargaRechazaTamanoNegativo: APROBADA
+calcularFacturaRechazaDescuentoInvalido: APROBADA
+estimarTiempoDescargaCalculaSegundos: APROBADA
+registrarLlamadaRechazaMinutosNegativos: APROBADA
+cambiarPlanRechazaVelocidadInvalida: APROBADA
+registrarLlamadaAcumulaMinutos: APROBADA
+
+10 ejecutadas; 0 fallas; 0 errores; 0 omitidas.
