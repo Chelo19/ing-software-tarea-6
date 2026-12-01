@@ -30,7 +30,6 @@ class ServiciosTest {
         assertEquals(50, resultado);
     }
 
-    // Validar si esto tenemos que incluirlo
     @Test
     void registrarLlamadaRechazaMinutosNegativos() {
         // Telefonia(numCuenta = 1, nomCliente = "Ana", domicilio = "Calle Uno", costo = 200, minutosIncluidos = 100, tarifaMinutoExtra = 2)
